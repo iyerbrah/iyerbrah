@@ -11,7 +11,7 @@
 
 I build AI agents and everything they need to be trusted: the evals that measure them, the code that checks them, and the servers they run on. Three are live, each with its evals and its failures in public.
 
-The rule behind all of it: **the model plans; code guarantees.** Every value sent to an insurance carrier, every price in a cart and every number in an analyst's answer is computed or checked in tested code, never taken on the model's word.
+The rule behind all of it: **the model plans; code guarantees.** Every value sent to an insurance carrier and every price in a cart is computed or checked in tested code, and an analyst's numbers come from queries it can show you, never from the model's word alone.
 
 <table>
   <tr>
